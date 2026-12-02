@@ -1,0 +1,24 @@
+{
+  "name": "the-impact-code",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/generate-vault.mjs",
+    "dev": "vite",
+    "vault": "node scripts/generate-vault.mjs",
+    "prebuild": "node scripts/generate-vault.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host --port 4173",
+    "test": "node scripts/generate-vault.mjs && node --test tests/vault.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.6",
+    "@fontsource/ibm-plex-sans-arabic": "^5.2.6",
+    "gsap": "^3.13.0",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.11"
+  }
+}
